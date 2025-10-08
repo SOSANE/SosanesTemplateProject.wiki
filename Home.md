@@ -16,4 +16,4 @@ The main purpose of this project is to hold a template with the Django/React/Doc
 
 # Technical documentation
 ## Setting up my environment
-- <to add (link to configure-local-environement-page)>
+- [Configure my environment](https://github.com/SOSANE/SosanesTemplateProject/wiki/Configure-local-environment)
