@@ -9,6 +9,6 @@ Read child pages:
 3. [Run project](https://github.com/SOSANE/SosanesTemplateProject/wiki/Running-the-project)
 
 # Troubleshooting
--> Refer to troubleshooting page
+- Refer to [troubleshooting page](https://github.com/SOSANE/SosanesTemplateProject/wiki/Troubleshooting)
 
 <br>
