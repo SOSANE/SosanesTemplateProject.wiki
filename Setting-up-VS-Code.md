@@ -37,4 +37,4 @@
 ...
 
 # All Done!
--> Next page running the application/connect to db
+-> Next up [running the application](https://github.com/SOSANE/SosanesTemplateProject/wiki/Running-the-project)
