@@ -11,19 +11,87 @@
 - [All done!](#all-done)
 
 # Prerequisite
-...
+Read list of requirements (lien)
 
 # Cloning the repo and connect to GitHub
 ...
 
 # VS Code Extensions
-...
+| Extension                                                                      | Author/Organisation |
+| ------------------------------------------------------------------------------ | ------------------- |
+| Python, Pylance, Python Debugger, Python Environments, Black Formatter, Pylint | Microsoft           |
+| Container Tools, Dev Containers, Docker                                        | Microsoft           |
+| ESLint                                                                         | Microsoft           |
+| GitHub Actions                                                                 | GitHub              |
+| GitLens — Git supercharged                                                     | GitKraken           |
+| PostgreSQL                                                                     | Chris Kolkman       |
+| Prettier                                                                       | Prettier            |
 
 # Update Git Configuration
-...
+Edit `C:\Users\<username>\.gitconfig` with
+```ini
+[core]
+	editor = code --wait
+[user]
+	email = <Some email>
+	username = <Some username>
+[init]
+	defaultBranch = main
+[push]
+  default = matching
+[alias]
+  up = pull --rebase
+  st = status
+  upd = remote update
+  a = add .
+  cm = commit
+  create = "!git checkout -b $1 && git push origin -u $1;"
+[gui]
+  encoding = utf-8
+```
 
 # Update VS Code User Settings
-...
+Edit `C:\Users\<username>\AppData\Roaming\Code\User\settings.json`
+```json
+"workbench.secondarySideBar.defaultVisibility": "hidden",
+"explorer.autoReveal": "focusNoScroll",
+"git.autofetch": true,
+"eslint.run": "onSave",
+"eslint.trace.server": "off",
+"editor.tabCompletion": "on",
+"diffEditor.ignoreTrimWhitespace": false,
+"workbench.editor.wrapTabs": true,
+"python.defaultInterpreterPath": "C:/Users/<username>/AppData/Local/Programs/Python/Python313/python",
+"python.analysis.autoImportCompletions": true,
+"[python]": {  
+"editor.defaultFormatter": "ms-python.black-formatter"
+ },
+"editor.formatOnType": true,
+"[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+"[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+"[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+"[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  }
+```
+
 
 # Configure Linting & Formatting
 
@@ -37,4 +105,4 @@
 ...
 
 # All Done!
--> Next up [running the application](https://github.com/SOSANE/SosanesTemplateProject/wiki/Running-the-project)
+Next up -> [running the application](https://github.com/SOSANE/SosanesTemplateProject/wiki/Running-the-project)
