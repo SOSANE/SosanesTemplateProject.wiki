@@ -33,8 +33,24 @@ Listing requirements for Sosane's Template Project
 - ...
 
 ### 8. Needed packages
-- ...
+Install locally: `django`, `djangorestframework`, `drf-spectacular`, `prettier`, `black`, `pylint`
+
+```sh
+pip install djangorestframework drf-spectacular prettier black pylint
+```
+
+Install locally: `prettier`, `snyk`, `snyk-to-html`
+
+```sh
+npm install -g prettier snyk snyk-to-html
+```
+
+if that does not work, run with this format:
+```sh
+npx npm install -g prettier
+```
 
 ### 9. Others
-- ...
+- Postman
+- Katalon/Selenium IDE
 
