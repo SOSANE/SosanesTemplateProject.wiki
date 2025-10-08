@@ -11,10 +11,32 @@
 - [All done!](#all-done)
 
 # Prerequisite
-Read list of requirements (lien)
+- VS Code, Python (e.g. 3.13), Git
+
+Read [list of requirements](https://github.com/SOSANE/SosanesTemplateProject/wiki/List-of-requirements)
+
 
 # Cloning the repo and connect to GitHub
-...
+## 1. With HTTPS
+```sh
+git clone https://github.com/SOSANE/SosanesTemplateProject.git
+```
+## 2. With SSH
+Create key:
+```sh
+ssh-keygen -t ed25519 -C "your_email@example.com"
+```
+A new key has been generated
+
+On GitHub, navigate to `Settings` > `SSH and GPG keys` > `New SSH key`
+
+Add the content of `C:\Users\<username>\.ssh\id_ed25519.pub` in key input box
+
+Clone project:
+```sh
+git clone git@github.com:SOSANE/SosanesTemplateProject.git
+```
+
 
 # VS Code Extensions
 | Extension                                                                      | Author/Organisation |
@@ -25,6 +47,8 @@ Read list of requirements (lien)
 | GitHub Actions                                                                 | GitHub              |
 | GitLens — Git supercharged                                                     | GitKraken           |
 | PostgreSQL                                                                     | Chris Kolkman       |
+| Django                                                                         | ...                 |
+| Django-Intellisense                                                            | ...                 |
 | Prettier                                                                       | Prettier            |
 
 # Update Git Configuration
