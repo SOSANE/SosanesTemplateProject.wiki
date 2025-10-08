@@ -17,15 +17,16 @@ The main purpose of this project is to hold a template with the Django/React/Doc
 # Technical documentation
 ## Tech stack
 Sosane's template project tech stack
-- Backend & API: Django 5.x (Python), Django Rest Framework (avec drf-spectacular)
+- Backend & API: Django 5.x (Python), Django Rest Framework (docs with drf-spectacular)
 - Cache: Redis
 - Base de données: PostgreSQL +14
-- Frontend: React/Redux +18 (Styling avec React Bootstrap, Tailwind CSS, Styled Components)
+- Frontend: React/Redux +18 (Styling with Tailwind CSS)
 - Frontend testing: Vitest + React Testing Library
 - Backend testing: Django's TestCase/DRF's APITestCase
-- Outils CI/CD: Github Actions, container avec Docker
+- CI/CD Tools: Github Actions
+- Container with Docker
 - Monitoring: Prometheus/Grafana
-- Reverse proxy: Nginx
+- Reverse proxy + web server: Nginx
 
 ## Setting up my environment
 - [Configure my environment](https://github.com/SOSANE/SosanesTemplateProject/wiki/Configure-local-environment)
