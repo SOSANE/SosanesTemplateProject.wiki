@@ -38,16 +38,16 @@ Edit `C:\Users\<username>\.gitconfig` with
 [init]
 	defaultBranch = main
 [push]
-  default = matching
+	default = matching
 [alias]
-  up = pull --rebase
-  st = status
-  upd = remote update
-  a = add .
-  cm = commit
-  create = "!git checkout -b $1 && git push origin -u $1;"
+	up = pull --rebase
+	st = status
+	upd = remote update
+	a = add .
+	cm = commit
+	create = "!git checkout -b $1 && git push origin -u $1;"
 [gui]
-  encoding = utf-8
+	encoding = utf-8
 ```
 
 # Update VS Code User Settings
@@ -96,10 +96,25 @@ Edit `C:\Users\<username>\AppData\Roaming\Code\User\settings.json`
 # Configure Linting & Formatting
 
 ## ESLint
+Check if ESLint extension is working.
+
 ...
 
+
 ## Pylint and Black Formatter
+Check if Pylint and Black formatter extensions are working.
+
 ...
+
+To verify formatting for `*.py` files, use `black` formatter:
+```sh
+python -m black --check . # OR use 'black check .'
+```
+
+Run linter with:
+```sh
+python -m pylint $(git ls-files *.py) # OR use 'python -m pylint --recursive=yes backend'
+```
 
 # Connect to extensions
 ...
