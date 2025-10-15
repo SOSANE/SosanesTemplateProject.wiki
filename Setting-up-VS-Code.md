@@ -45,10 +45,17 @@ git clone git@github.com:SOSANE/SosanesTemplateProject.git
 | Container Tools, Dev Containers, Docker                                        | Microsoft           |
 | ESLint                                                                         | Microsoft           |
 | GitHub Actions                                                                 | GitHub              |
+| Git Graph                                                                      | mhutchie            |
+| Git History Diff                                                               | Hui Zhou            |
 | GitLens — Git supercharged                                                     | GitKraken           |
 | PostgreSQL                                                                     | Chris Kolkman       |
-| Django                                                                         | ...                 |
-| Django-Intellisense                                                            | ...                 |
+| Django                                                                         | Baptiste Darthenay  |
+| Django-Intellisense                                                            | shamanu4            |
+| Path Intellisense                                                              | Christian Kohler    |
+| Tailwind Intellisense                                                          | Tailwind Labs       |
+| Vitest                                                                         | Vitest              |
+| YAML                                                                           | Red Hat             |
+| Live Share                                                                     | Microsoft           |
 | Prettier                                                                       | Prettier            |
 
 # Update Git Configuration
